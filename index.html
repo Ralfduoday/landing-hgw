@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HGW Diamantes | Oportunidad</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white">
+
+  <section class="min-h-screen flex flex-col justify-center items-center text-center p-6">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Descubre si calificas para generar ingresos desde casa 💎</h1>
+    <p class="text-lg text-gray-300 mb-6 max-w-2xl">Buscamos personas comprometidas que quieran cambiar su situación económica con un sistema probado.</p>
+    <a href="#form" class="bg-yellow-500 text-black px-6 py-3 rounded-2xl font-bold">Aplicar ahora</a>
+  </section>
+
+  <section id="form" class="bg-white text-black p-6 md:p-10 rounded-t-3xl">
+    <h2 class="text-2xl font-bold mb-4">Formulario de Aplicación</h2>
+    <form id="leadForm" class="grid gap-4">
+
+      <input type="text" placeholder="Nombre completo" required class="p-3 border rounded">
+      <input type="number" placeholder="Edad" required class="p-3 border rounded">
+      <input type="text" placeholder="Ciudad" required class="p-3 border rounded">
+      <input type="tel" placeholder="WhatsApp" required class="p-3 border rounded">
+
+      <select class="p-3 border rounded">
+        <option>¿Tienes ingresos actualmente?</option>
+        <option>Sí, estables</option>
+        <option>Sí, pero no suficientes</option>
+        <option>No</option>
+      </select>
+
+      <select class="p-3 border rounded">
+        <option>¿Te gustaría generar ingresos adicionales?</option>
+        <option>Sí urgentemente</option>
+        <option>Estoy evaluando</option>
+        <option>Solo mirando</option>
+      </select>
+
+      <select class="p-3 border rounded">
+        <option>¿Cuánto tiempo puedes dedicar?</option>
+        <option>1-2 horas diarias</option>
+        <option>Fines de semana</option>
+        <option>No estoy seguro</option>
+      </select>
+
+      <select class="p-3 border rounded">
+        <option>¿Estás dispuesto a invertir?</option>
+        <option>Sí</option>
+        <option>Depende</option>
+        <option>No</option>
+      </select>
+
+      <select class="p-3 border rounded">
+        <option>¿Te gustaría que te contactemos por llamada?</option>
+        <option>Sí</option>
+        <option>No</option>
+      </select>
+
+      <input type="text" placeholder="¿En qué horario podemos llamarte?" class="p-3 border rounded">
+
+      <textarea placeholder="¿Por qué quieres esta oportunidad?" class="p-3 border rounded"></textarea>
+
+      <button type="submit" class="bg-black text-white py-3 rounded-xl font-bold">Enviar aplicación</button>
+
+    </form>
+
+    <p class="text-sm mt-4 text-gray-600">Revisaremos tu información y si cumples el perfil te contactaremos por WhatsApp.</p>
+  </section>
+
+  <script>
+    document.getElementById('leadForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      window.location.href = "https://wa.me/573177641377?text=Hola%20ya%20llen%C3%A9%20la%20encuesta%20y%20quiero%20informaci%C3%B3n";
+    });
+  </script>
+
+</body>
+</html>
